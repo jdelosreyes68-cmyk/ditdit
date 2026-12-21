@@ -1,1 +1,0 @@
-"""Independent dashboard view renderers."""
