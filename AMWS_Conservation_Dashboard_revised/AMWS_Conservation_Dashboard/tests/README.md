@@ -1,0 +1,1 @@
+Basic smoke test. Run with `python -m pytest tests`. Add workbook-specific header and scoring tests after confirming final survey structure.
